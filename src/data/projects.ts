@@ -276,6 +276,23 @@ export const projects: Project[] = [
   },
   {
     id: 'project-16',
+    title: '剧情笔记项目',
+    subtitle: 'plot-notes',
+    description: '追剧时记下疑问和伏笔，等剧情揭晓再补上答案。按作品管理笔记，也能整理时间轴、绘制人物关系图、撰写剧情解析和随手画草图。',
+    tags: ['TypeScript', 'React', 'Vite', 'Supabase', 'Tiptap', 'React Flow'],
+    categories: ['web'],
+    developmentCycle: '6天',
+    developmentEnvironment: '居家开发，没有工作，没有收入，在抑郁症和孤独的陪伴下。',
+    status: '已发布。',
+    releaseDate: '2026-11-20',
+    roles: ['架构设计', '前端', 'UI/UX', '测试', '维护'],
+    links: [
+      { name: 'GitHub', url: 'https://github.com/HatsuSumi/plot-notes' },
+      { name: '主页', url: 'https://notes.hatsusumi.com/' }
+    ]
+  },
+  {
+    id: 'project-17',
     title: '未来的独立游戏项目',
     subtitle: 'Future-Game',
     description: '一个未来的独立游戏项目，目前正在构思中，属于超先导预告了。',
